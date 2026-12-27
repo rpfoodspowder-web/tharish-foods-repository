@@ -1,83 +1,266 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
 <title>THARISH Foods - Fresh Masala Powders</title>
+
 <style>
-  body { margin:0; font-family:Arial,sans-serif; color:#333; background:#fffaf0; }
-  header { background:#c0392b; color:#fff; text-align:center; padding:40px 20px; }
-  header h1 { margin:0 0 8px; font-size:2rem; }
-  header p { margin:0; color:#ffe9a8; }
-  section { max-width:800px; margin:0 auto; padding:30px 20px; }
-  h2 { color:#c0392b; }
-  .products { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px; }
-  .card { background:#fff; border-top:5px solid #f1c40f; padding:20px; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,.1); text-align:center; }
-  .btn { display:inline-block; background:#25d366; color:#fff; padding:14px 28px; border-radius:30px; text-decoration:none; font-weight:bold; }
-  footer { background:#333; color:#fff; text-align:center; padding:20px; font-size:.9rem; }
-.logo {
-    width: 220px;
-    max-width: 80%;
-    height: auto;
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+    background: #fffaf0;
+}
+
+/* HEADER */
+
+header {
+    background: #dff0d8;
+    padding: 15px 10px;
+}
+
+.header-layout {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+/* LOGOS */
+
+.header-logo img {
+    width: 100px;
+    height: 85px;
+    object-fit: contain;
     display: block;
-    margin: 0 auto 15px;
-  }</style>
+    margin: auto;
+}
+
+/* CENTRE TEXT */
+
+.header-title {
+    color: #24552e;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.header-title span {
+    display: block;
+    margin-top: 8px;
+    color: #a05a20;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* MAIN CONTENT */
+
+section {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+h2 {
+    color: #c0392b;
+}
+
+.products {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    background: #fff;
+    border-top: 5px solid #f1c40f;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,.1);
+    text-align: center;
+}
+
+/* WHATSAPP BUTTON */
+
+.btn {
+    display: inline-block;
+    background: #25d366;
+    color: #fff;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    font-size: .9rem;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .header-layout {
+        grid-template-columns: 65px 1fr 65px;
+        gap: 5px;
+    }
+
+    .header-logo img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .header-title {
+        font-size: 20px;
+        letter-spacing: 0;
+    }
+
+    .header-title span {
+        font-size: 11px;
+        letter-spacing: 0;
+        margin-top: 5px;
+    }
+
+}
+
+</style>
 </head>
+
 <body>
+
+<!-- HEADER -->
+
 <header>
-  <header>
-  <div class="container header-layout">
 
-    <!-- Left Logo -->
+<div class="header-layout">
+
+    <!-- LEFT LOGO -->
+
     <div class="header-logo">
-      <img src="assets/logo.png" alt="THARISH Foods Logo">
+        <img src="assets/logo.png"
+        alt="THARISH Foods Logo">
     </div>
 
-    <!-- Centre Brand Name -->
+    <!-- CENTRE BRAND NAME -->
+
     <div class="header-title">
-      THARISH FOODS
-      <span>Authentic Taste • Quality Spices</span>
+
+        THARISH Foods
+
+        <span>
+            Rich Aroma • Rich Taste
+        </span>
+
     </div>
 
-    <!-- Right Logo -->
+    <!-- RIGHT LOGO -->
+
     <div class="header-logo">
-      <img src="assets/logo.png" alt="THARISH Foods Logo">
+        <img src="assets/logo.png"
+        alt="THARISH Foods Logo">
     </div>
 
-  </div>
+</div>
+
 </header>
-</header>
-</h1>THARISH Foods</h1>
-<section>
-  <h2>About Us</h2>
-  <p>THARISH Foods makes quality masala powders with fresh ingredients, great taste and rich aroma, for everyday home cooking.</p>
-</section>
+
+
+<!-- ABOUT US -->
 
 <section>
-  <h2>Our Products</h2>
-  <div class="products">
-    <div class="card"><h3>THARISH Sambar Powder</h3></div>
-<div class="card"><h3>THARISH Rasam Powder</h3></div>
-<div class="card"><h3>THARISH Idly Chilly Powder</h3></div>
-<div class="card"><h3>THARISH Fish Fry Powder</h3></div>
-<div class="card"><h3>THARISH Chicken Fry 65 Powder</h3></div>
-<div class="card"><h3>THARISH Turmeric Powder</h3></div>
-<div class="card"><h3>THARISH Biriyani Masala</h3></div>
-<div class="card"><h3>THARISH Coriander Powder</h3></div>
-<div class="card"><h3>THARISH Garam Masala</h3></div>
-<div class="card"><h3>THARISH Chilly Powder</h3></div>
-<div class="card"><h3>THARISH Curry Powder</h3></div>
-<div class="card"><h3>THARISH Mutton Curry Powder</h3></div>
-<div class="card"><h3>THARISH Moringa Powder</h3></div>
-  </div>
+
+    <h2>About Us</h2>
+
+    <p>
+        THARISH Foods makes quality masala powders
+        with fresh ingredients, great taste and rich
+        aroma, for everyday home cooking.
+    </p>
+
 </section>
+
+
+<!-- OUR PRODUCTS -->
+
+<section>
+
+    <h2>Our Products</h2>
+
+    <div class="products">
+
+        <div class="card"><h3>THARISH Sambar Powder</h3></div>
+
+        <div class="card"><h3>THARISH Rasam Powder</h3></div>
+
+        <div class="card"><h3>THARISH Idly Chilly Powder</h3></div>
+
+        <div class="card"><h3>THARISH Fish Fry Powder</h3></div>
+
+        <div class="card"><h3>THARISH Chicken 65 Powder</h3></div>
+
+        <div class="card"><h3>THARISH Turmeric Powder</h3></div>
+
+        <div class="card"><h3>THARISH Biriyani Masala</h3></div>
+
+        <div class="card"><h3>THARISH Coriander Powder</h3></div>
+
+        <div class="card"><h3>THARISH Garam Masala</h3></div>
+
+        <div class="card"><h3>THARISH Chilly Powder</h3></div>
+
+        <div class="card"><h3>THARISH Curry Powder</h3></div>
+
+        <div class="card"><h3>THARISH Mutton Curry Powder</h3></div>
+
+        <div class="card"><h3>THARISH Moringa Powder</h3></div>
+
+    </div>
+
+</section>
+
+
+<!-- ORDER NOW -->
 
 <section style="text-align:center">
-  <h2>Order Now</h2>
-  <a class="btn" href="https://wa.me/918778522332">Order on WhatsApp</a>
+
+    <h2>Order Now</h2>
+
+    <a class="btn"
+    href="https://wa.me/918778522332"
+    target="_blank">
+
+        Order on WhatsApp
+
+    </a>
+
 </section>
 
-<footer>&copy; 2026 THARISH Foods. All rights reserved.</footer>
+
+<!-- FOOTER -->
+
+<footer>
+
+    &copy; 2026 THARISH Foods.
+    All rights reserved.
+
+</footer>
+
 </body>
 </html>
